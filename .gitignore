@@ -1,0 +1,61 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+bower_components/
+
+# Build output
+dist/
+build/
+.next/
+.nuxt/
+.output/
+
+# Transpiled sources
+*.tsbuildinfo
+
+# Testing
+coverage/
+.nyc_output
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Caches and temporary
+.cache/
+.tmp/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# Editors
+.vscode/
+.idea/
+
+# System
+Thumbs.db
+.DS_Store
+
+# Certificates/keys
+*.pem
+*.key
+*.p12
+
+# Logs from Docker/PM2/etc.
+*.pid
+*.seed
+
